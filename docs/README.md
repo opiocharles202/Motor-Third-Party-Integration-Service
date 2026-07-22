@@ -11,6 +11,7 @@ operates. Start here, then follow the links below for the topic you need.
 | [04-database-schema.md](./04-database-schema.md) | The `payments_printed` table, its columns, keys, and indexes |
 | [05-operations.md](./05-operations.md) | Install, migrate, run, test, and the email alerts you'll receive |
 | [06-security.md](./06-security.md) | The security posture and the reasoning behind each control |
+| [07-windows-service.md](./07-windows-service.md) | How the worker runs as a native Windows Service — design choices, how it was built, step-by-step install/uninstall |
 
 ## One-paragraph summary
 
