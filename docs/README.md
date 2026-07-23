@@ -12,6 +12,7 @@ operates. Start here, then follow the links below for the topic you need.
 | [05-operations.md](./05-operations.md) | Install, migrate, run, test, and the email alerts you'll receive |
 | [06-security.md](./06-security.md) | The security posture and the reasoning behind each control |
 | [07-windows-service.md](./07-windows-service.md) | How the worker runs as a native Windows Service — design choices, how it was built, step-by-step install/uninstall |
+| [08-server-deployment-troubleshooting.md](./08-server-deployment-troubleshooting.md) | Real issues hit deploying to a fresh server (env config, named SQL instances, DB permissions) — symptom, cause, fix, and why |
 
 ## One-paragraph summary
 
