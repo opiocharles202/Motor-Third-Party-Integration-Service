@@ -39,7 +39,12 @@ export async function createMssqlDialect(
             },
           },
           options: {
-            port: config.port,
+            // Mutually exclusive in Tedious: a named instance's port is
+            // resolved dynamically via the SQL Browser service (UDP 1434),
+            // so `port` is only sent when there's no instance name.
+            ...(config.instanceName
+              ? { instanceName: config.instanceName }
+              : { port: config.port }),
             database: config.database,
             encrypt: config.encrypt,
             trustServerCertificate: config.trustServerCertificate,

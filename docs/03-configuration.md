@@ -21,7 +21,7 @@ gitignored and must never be committed.
 
 | Variable | Required | Default | Notes |
 | --- | --- | --- | --- |
-| `DB_HOST` | yes | — | SQL Server hostname |
+| `DB_HOST` | yes | — | SQL Server hostname. Supports the `HOST\INSTANCE` named-instance form (e.g. `ICEA-TEST-001\NAVDEMO`) — when an instance name is present, `DB_PORT` is ignored and the port is resolved dynamically via the SQL Server Browser service (requires UDP 1434 reachable from this host to the SQL Server) |
 | `DB_PORT` | no | `1433` | |
 | `DB_NAME` | yes | — | Database must already exist — the service only creates the *table* (via migration), never the database itself |
 | `DB_USER` | yes | — | Recommend a least-privilege login — see [06-security.md](./06-security.md) |
